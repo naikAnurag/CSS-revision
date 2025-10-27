@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  text-align: center;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.header,
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header {
+  background-color: rgb(251, 148, 163);
+  height: 15vmin;
+}
+
+.main {
+  background-color: rgb(143, 200, 250);
+  height: 100vh;
+}
+
+.footer {
+  background-color: rgb(215, 140, 247);
+  height: 10vmin;
+}
+
+.content {
+  background-color: rgb(186, 255, 163);
+  height: 40vmin;
+  width: 50vmin;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.m-content {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 3rem;
+  margin-bottom: 2rem;
+}
+
+img {
+  height: 40vmin;
+}
